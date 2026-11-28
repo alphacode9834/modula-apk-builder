@@ -308,9 +308,9 @@ class MainActivity : AppCompatActivity() {
                 super.onPageFinished(view, url)
                 if (!url.isNullOrBlank()) urlInput.setText(url)
                 if (BuildConfig.MODULE_CUSTOM_CSS && customCss.isNotBlank()) {
-                    val safe = customCss.replace("\\", "\\\\").replace("'", "\\'").replace("\n", " ")
+                    val jsCss = org.json.JSONObject.quote(customCss)
                     view?.evaluateJavascript(
-                        "(function(){var s=document.createElement('style');s.textContent='$safe';document.head.appendChild(s);})();",
+                        "(function(){var s=document.createElement('style');s.textContent=" + jsCss + ";document.head.appendChild(s);})();",
                         null
                     )
                 }
