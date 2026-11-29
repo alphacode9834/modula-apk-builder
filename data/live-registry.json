@@ -14,7 +14,7 @@
   },
   "customExtensions": [],
   "siteConfig": {
-    "maintenanceMode": true,
+    "maintenanceMode": false,
     "builderPaused": false,
     "announcementBar": {
       "enabled": true,
