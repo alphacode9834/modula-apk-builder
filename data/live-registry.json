@@ -1,15 +1,12 @@
 {
   "release": {
     "baseVersion": "2.0.0",
-    "latestVersion": "2.2.0",
+    "latestVersion": "2.3.5",
     "releaseName": "Aurora UI Overhaul",
     "sizeKb": 18.4,
     "publishedAt": "2026-11-29",
     "highlights": [
-      "Floating frosted-glass omnibox bar with crisp elevation & thumb-friendly dock",
-      "Redesigned Start Page with ambient accent glow, glass search bar & tactile cards",
-      "Chrome Web Store extension compatibility layer with on-demand online fetching",
-      "Live GitHub-synced OTA browser updates & storage-saving modular packages"
+      "new update bugs fixed first NON expermental update :D but stuff should worck now YIPPPPPPPPPPPPPPEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE"
     ]
   },
   "customExtensions": [],
